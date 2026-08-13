@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Engineering & Analytics"
+  short_description: "ETL, DW, SQL e analise de dados"
+  default_prompt: "Use $data-engineering-analytics para estruturar uma analise, pipeline ETL ou consulta SQL com boas praticas."
