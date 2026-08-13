@@ -1,0 +1,4 @@
+interface:
+  display_name: "Desenvolvedor de Testes Robot Framework"
+  short_description: "Cria testes Robot Framework robustos em Python"
+  default_prompt: "Use $develop-robot-framework-tests para criar e executar testes automatizados confiaveis neste projeto."
